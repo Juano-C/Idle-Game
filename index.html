@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Idle Forge Universe</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Idle Forge Universe</h1>
+            <p>Construye tu cosmos desde cero</p>
+        </div>
+
+        <div class="resources">
+            <div class="resource">
+                <div>Esencia Cósmica</div>
+                <div id="cosmic-essence" class="resource-value">0</div>
+            </div>
+            <div class="resource">
+                <div>Recolectores</div>
+                <div id="collectors-count" class="resource-value">0</div>
+            </div>
+            <div class="resource">
+                <div>Esencia/segundo</div>
+                <div id="essence-per-second" class="resource-value">0</div>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div class="left-panel">
+                <div class="click-area" id="click-area">
+                    <h2>¡Haz clic para generar Esencia Cósmica!</h2>
+                    <p>+1 Esencia por clic</p>
+                </div>
+
+                <div class="panel">
+                    <h3 class="panel-title">Automatización</h3>
+                    <div id="automation-container"></div>
+                </div>
+
+                <div class="panel">
+                    <h3 class="panel-title">Mejoras</h3>
+                    <div id="upgrades-container"></div>
+                </div>
+            </div>
+
+            <div class="right-panel">
+                <div class="panel">
+                    <h3 class="panel-title">Estadísticas</h3>
+                    <div id="stats-container">
+                        <p>Total de esencia generada: <span id="total-essence">0</span></p>
+                        <p>Clics totales: <span id="total-clicks">0</span></p>
+                        <p>Tiempo jugado: <span id="play-time">00:00:00</span></p>
+                    </div>
+                </div>
+
+                <div class="panel">
+                    <h3 class="panel-title">Logros</h3>
+                    <div id="achievements-container">
+                        <button id="view-achievements-btn" class="button">Ver logros</button>
+                    </div>
+                </div>
+
+                <!-- Modal de Logros -->
+                <div id="achievements-modal" class="modal hidden">
+                    <div class="modal-content">
+                        <h3>Lista de Logros</h3>
+                        <div id="achievements-list"></div>
+                        <button id="close-achievements-btn" class="button warning">Cerrar</button>
+                    </div>
+                </div>
+
+
+                <div class="panel">
+                    <h3 class="panel-title">Sistema de Prestigio</h3>
+                    <div id="prestige-container">
+                        <p>Estrellas de Dios: <span id="god-stars">0</span></p>
+                        <button id="prestige-button" class="button" disabled>Big Bang (Reiniciar con bonus)</button>
+                        <p id="prestige-requirement">Requiere 100.000 Esencia Cósmica</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="notification" class="notification"></div>
+
+    <!-- Scripts en ORDEN CORRECTO -->
+    <script src="js/utils/helpers.js"></script>
+    <script src="js/utils/formatters.js"></script>
+    <script src="js/utils/save-manager.js"></script>
+
+    <script src="js/game/core.js"></script>
+    <script src="js/game/resources.js"></script>
+    <script src="js/game/buildings.js"></script>
+    <script src="js/game/prestige.js"></script>
+    <script src="js/game/achievements.js"></script>
+
+    <script src="js/ui/notifications.js"></script>
+    <script src="js/ui/manager.js"></script>
+    <script src="js/ui/save-ui.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
