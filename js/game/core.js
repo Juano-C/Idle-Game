@@ -132,7 +132,7 @@ function setupEventListeners() {
 // Manejar clic del jugador
 function handleClick(event) {
     // Ganancia por clic
-    let clickGain = 100000; // Modo debug
+    let clickGain = 1; // Modo debug
 
     // Bonus de estrellas de dios
     clickGain *= (1 + gameState.resources.godStars * 0.1);
